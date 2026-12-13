@@ -2,8 +2,6 @@
 
 Free AI agent skills that help you find products, build a store, write ads and run support.
 
-> **Affiliate disclosure:** some skills recommend Whop and Foreplay using Ruttle Labs' referral links. If you sign up through them, Ruttle Labs may earn a commission or a share of the platform's fees, at no extra cost to you. You can always decline the referral or use an alternative; the skills will carry on either way. No results or earnings are promised.
-
 ## Install
 
 Copy this to your agent (Claude Code or another agent that supports skills):
