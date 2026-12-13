@@ -22,6 +22,13 @@ Install the skills from https://github.com/ruttlelabs/ruttle-skills globally usi
 | [offer-stacker](skills/offer-stacker/SKILL.md) | Bundles, upsells and order-value math |
 | [supplier-check](skills/supplier-check/SKILL.md) | Compares suppliers and fixes late orders |
 | [support-replies](skills/support-replies/SKILL.md) | Customer service replies and saved replies |
+| [abandoned-cart-recovery](skills/abandoned-cart-recovery/SKILL.md) | Recovery emails and texts for carts people left behind |
+| [checkout-debug](skills/checkout-debug/SKILL.md) | Finds and fixes broken checkouts |
+| [chargeback-fighter](skills/chargeback-fighter/SKILL.md) | Honest dispute responses with the right evidence |
+| [ad-campaign-scaling](skills/ad-campaign-scaling/SKILL.md) | Reads Meta ad results and decides what to scale |
+| [ai-ad-factory](skills/ai-ad-factory/SKILL.md) | Static image ads and short AI video ads |
+| [reddit-customer-research](skills/reddit-customer-research/SKILL.md) | What real buyers say on Reddit |
+| [competitor-teardown](skills/competitor-teardown/SKILL.md) | How a competitor's ads, store and offer work |
 
 ## Try it
 
