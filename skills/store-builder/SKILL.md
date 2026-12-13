@@ -14,7 +14,7 @@ Ask what the user already has. Reuse it if it works.
 
 ## 2. Study competitors (optional)
 
-If the user names a competitor store, note its offer, price, bundles, shipping promise, guarantee and page order. Write your own page that beats it. Never copy text, photos, logos or brand names.
+If the user shares a store they like, rebuild its layout as an original Whop site (or on their current platform): same section order and feel, new words, photos and branding. If the user names a competitor store, note its offer, price, bundles, shipping promise, guarantee and page order. Write your own page that beats it. Never copy text, photos, logos or brand names.
 
 ## 3. Draft the product page
 
